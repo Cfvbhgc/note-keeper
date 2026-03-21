@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/action_search"
+        android:icon="@android:drawable/ic_menu_search"
+        android:title="@string/search"
+        app:showAsAction="ifRoom" />
+
+    <item
+        android:id="@+id/action_toggle_theme"
+        android:title="@string/toggle_theme"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/action_sort"
+        android:title="@string/sort_by"
+        app:showAsAction="never">
+
+        <menu>
+            <item
+                android:id="@+id/action_sort_updated"
+                android:title="@string/sort_last_updated" />
+            <item
+                android:id="@+id/action_sort_date"
+                android:title="@string/sort_date_created" />
+            <item
+                android:id="@+id/action_sort_title"
+                android:title="@string/sort_title" />
+        </menu>
+    </item>
+
+</menu>
