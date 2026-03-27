@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">NoteKeeper</string>
+
+    <!-- Actions -->
+    <string name="add_note">Add note</string>
+    <string name="save_note">Save note</string>
+    <string name="delete_note">Delete note</string>
+    <string name="pin_note">Pin note</string>
+    <string name="manage_tags">Manage tags</string>
+    <string name="search">Search</string>
+    <string name="toggle_theme">Toggle theme</string>
+    <string name="sort_by">Sort by</string>
+    <string name="sort_date_created">Date created</string>
+    <string name="sort_last_updated">Last updated</string>
+    <string name="sort_title">Title</string>
+
+    <!-- Hints -->
+    <string name="hint_title">Title</string>
+    <string name="hint_content">Start writing...</string>
+    <string name="search_notes_hint">Search notes...</string>
+    <string name="new_tag_hint">New tag name</string>
+
+    <!-- Messages -->
+    <string name="note_saved">Note saved</string>
+    <string name="note_deleted">Note deleted</string>
+    <string name="tag_created">Tag created</string>
+    <string name="empty_notes_message">No notes yet.\nTap + to create one.</string>
+    <string name="no_search_results">No matching notes found.</string>
+
+    <!-- Errors -->
+    <string name="error_title_required">Title is required</string>
+    <string name="error_tag_name_required">Tag name is required</string>
+
+    <!-- Dialog -->
+    <string name="select_tags">Select Tags</string>
+    <string name="done">Done</string>
+    <string name="cancel">Cancel</string>
+    <string name="add">Add</string>
+
+    <!-- Accessibility -->
+    <string name="pinned">Pinned</string>
+</resources>
